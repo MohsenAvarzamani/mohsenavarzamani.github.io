@@ -1,0 +1,16 @@
+---
+title: "Mohsen Avarzamani"
+image: photo.jpg
+about: 
+  template: jolla
+  links:
+ 
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mohsen-avarzamani
+    - icon: github
+      text: Github
+      href: https://github.com/MohsenAvarzamani
+---
+
+As a Project engineer with over 7 years of experience, I specialize in civil engineering projects. My expertise includes project planning, risk management and cost management.As a Project engineer with over 7 years of experience, I specialize in civil engineering projects. My expertise includes project planning, risk management and cost management.

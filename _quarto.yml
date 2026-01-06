@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  description: "A blog built with Quarto"
+  site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  title: "Mohsen Avarzamani"
+  navbar:
+    left: 
+      - text: "Home"
+        file: index.qmd
+      - text: "Portfolio"
+        file: Portfolio.qmd
+      - text: "CV"
+        file: CV.qmd
+    right:
+      - icon: github
+        href: https://github.com/MohsenAvarzamani
+ 
+format:
+  html:
+    theme:
+      - flatly
+      - brand
+    css: styles.css
+
+editor: visual
+
