@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://your-website-url.example.com/index.html</loc>
+    <lastmod>2026-01-06T08:44:55.141Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
+    <lastmod>2026-01-05T13:08:59.994Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/CV.html</loc>
+    <lastmod>2026-01-05T14:54:14.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/about.html</loc>
+    <lastmod>2026-01-05T14:52:44.103Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/Portfolio.html</loc>
+    <lastmod>2026-01-06T08:47:31.571Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
+    <lastmod>2026-01-06T09:18:45.031Z</lastmod>
+  </url>
+</urlset>
